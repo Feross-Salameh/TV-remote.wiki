@@ -1,4 +1,4 @@
-# Initial Idea:
+# Initial Idea
 What I wanted to do was to be able to walk into my house, tap a button on my phone, and have the speakers turn on, playing playing Pandora, or turn on the TV and pop up Netflix. So far that's the basic idea. A few things need to happen for this to become a reality:
 
 Client-side App for Android/Windows/IOS, possibly with home screen widgets.
