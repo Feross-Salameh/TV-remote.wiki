@@ -5,7 +5,7 @@ Client-side App for Android/Windows/IOS, possibly with home screen widgets. I st
 
 Server-side service running on a local computer, video connected to TV/receiver. This will be in VS 2015 using C#.
 
-Micro-controller taking/sending IR commands to various devices, with attached IR transmitter, possibly also a IR receiver. I will be using the [Freedom-KL25z](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freedom-development-platform-for-kinetis-kl14-kl15-kl24-kl25-mcus:FRDM-KL25Z), with the Keil uVision5 IDE using C++.
+Micro-controller taking/sending IR commands to various devices, with attached IR transmitter, possibly also a IR receiver. I will be using the [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno), with the Arduino software IDE using C++. This was to be another MC (freescale freedom kl25z) but I have having a lot of difficulty finding the proper drivers for this product, so I decided to go with more standardized hardware.
 
 # Other thoughts
 For communication between client/server, I will be using the networking library ZMQ and will transfer data in JSON packets. ZMQ is a cross platform networking library that has bindings for most languages, including Java, C#, and C++.
